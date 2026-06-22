@@ -180,7 +180,7 @@ Keep it conversational and direct — this is read out loud to a field crew. No 
           
         },
         body: JSON.stringify({
-          model: "claude-sonnet-4-20250514",
+          model: "claude-sonnet-4-6",
           max_tokens: 1000,
           messages: [{ role: "user", content: prompt }],
         }),
